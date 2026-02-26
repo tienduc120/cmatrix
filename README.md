@@ -37,3 +37,11 @@ Press `Esc` or `Q` to quit.
 - Each process renders falling columns of random ASCII/alphanumeric characters using Pygame
 - A semi-transparent black overlay is blitted each frame to create the fading trail effect
 - The "head" of each column is rendered in bright green (`200, 255, 200`)
+
+## Make Windows Shortcut Hotkey
+
+- Right-click on Desktop → New > Shortcut
+- Add Location:
+```bash
+pythonw C:\Users\tiend\matrix.py
+```
